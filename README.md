@@ -1,6 +1,6 @@
 # Check a percentage field
 
-**Aquarium exhibits** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3105) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-a-percentage-field)
+**Aquarium exhibits** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3105)
 
 **Can a display be more than full?** The exhibit dashboard accepts a percentage between zero and one hundred. A typo could stretch its chart and hide useful differences.
 
